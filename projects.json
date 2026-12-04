@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "cryptotrader-ai",
+    "title": "CryptoTrader AI",
+    "description": "A Windows-first paper research platform with Python risk gates and a read-only React/TypeScript dashboard. This public showcase describes the architecture without publishing the private engine or research data.",
+    "tech": "Python / React / TypeScript / SQLite",
+    "preview": "https://aryong417.github.io/cryptotrader-ai-showcase/",
+    "source": "https://github.com/aryong417/cryptotrader-ai-showcase",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "hulme-martin",
+    "title": "Hulme Martin Shopify Theme",
+    "description": "Industrial storefront development with native Shopify sections, reusable blocks and editable templates. Studio v2 includes a matching 17-page static preview; the later Meridian variant is included separately as development source.",
+    "tech": "Shopify Liquid / JSON / CSS / JavaScript",
+    "preview": "https://aryong417.github.io/hulme-martin-shopify-theme/",
+    "source": "https://github.com/aryong417/hulme-martin-shopify-theme",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "newsflash",
+    "title": "Chronicle of the Dog",
+    "description": "An editorial frontend prototype from the existing newsflash-style-bytes repository, originally developed with Lovable. React components, news layouts and responsive typography; sample articles are labelled and account features are disabled.",
+    "tech": "React / TypeScript / Vite / Tailwind / shadcn/ui",
+    "preview": "https://aryong417.github.io/newsflash-style-bytes/",
+    "source": "https://github.com/aryong417/newsflash-style-bytes",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "black-fox-tree-care",
+    "title": "Black Fox Tree Care",
+    "description": "Multi-page arborist website concepts and reusable Duda widgets.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/black-fox-tree-care/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/black-fox-tree-care",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "gosport-routes",
+    "title": "Gosport Routes",
+    "description": "Community arts homepage, programme pages and holding-page exploration.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/gosport-routes/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/gosport-routes",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "intelligent-air",
+    "title": "Intelligent Air",
+    "description": "Responsive air-conditioning homepage with Webflow section exports.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/intelligent-air/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/intelligent-air",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "nightingales-care",
+    "title": "Nightingales Care",
+    "description": "Care-services homepage redesign with responsive navigation and enquiry layout.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/nightingales-care/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/nightingales-care",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "lotus-muay-thai",
+    "title": "Lotus Muay Thai",
+    "description": "Muay Thai homepage concept with coaching, classes and training photography.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/lotus-muay-thai/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/lotus-muay-thai",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "danco-air-conditioning",
+    "title": "Danco Air Conditioning",
+    "description": "Air-conditioning service landing page and Duda embed.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/danco-air-conditioning/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/danco-air-conditioning",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "dinos-designs",
+    "title": "Dino’s Designs",
+    "description": "Builder homepage, service pages and responsive interface components.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/dinos-designs/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/dinos-designs",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "alton-property-team",
+    "title": "Alton Property Team",
+    "description": "Property-market editorial pages, selling guidance and location-page studies.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/alton-property-team/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/alton-property-team",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "legacy-care-solent",
+    "title": "Legacy Care Solent",
+    "description": "Care homepage preview and reusable service, process and FAQ sections.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/legacy-care-solent/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/legacy-care-solent",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "prestige-houses",
+    "title": "Prestige Houses",
+    "description": "Trades website concepts with service, project and location pages.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/prestige-houses/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/prestige-houses",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "manderley-capital",
+    "title": "Manderley Capital",
+    "description": "Property investment brand website concept and supporting content pages.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/manderley-capital/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/manderley-capital",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "manderley-property",
+    "title": "Manderley Property",
+    "description": "Residential property website concepts and accommodation layouts.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/manderley-property/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/manderley-property",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "1osb-foundation",
+    "title": "1OSB Bains Foundation",
+    "description": "Charitable foundation homepage design explorations.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/1osb-foundation/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/1osb-foundation",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  },
+  {
+    "slug": "thrive-digital",
+    "title": "Thrive Digital",
+    "description": "Agency landing pages for web design, SEO, advertising and mobile apps.",
+    "preview": "https://aryong417.github.io/stuart-web-projects/projects/thrive-digital/",
+    "source": "https://github.com/aryong417/stuart-web-projects/tree/main/projects/thrive-digital",
+    "tech": "HTML / CSS / JavaScript",
+    "status": "Public portfolio preview and source available"
+  }
+]
